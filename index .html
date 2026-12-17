@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College AI — Помощник колледжа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-icon">✦</div><div><b>College AI</b><small>Помощник колледжа</small></div></div>
+      <button class="new-chat" id="newChat">＋ Новый диалог</button>
+      <div class="side-label">МЕНЮ</div>
+      <button class="nav active" data-view="chat">▣ Чат с помощником</button>
+      <button class="nav" data-view="knowledge">▤ База знаний</button>
+      <button class="nav" data-view="about">ⓘ О проекте</button>
+      <div class="sidebar-bottom"><div class="avatar">М</div><div><b>Мерген</b><small>Студент</small></div></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">✦ College AI</div><div class="status"><span></span> Помощник доступен</div></header>
+      <section class="view" id="chatView">
+        <div class="welcome" id="welcome">
+          <div class="hero-icon">✦</div>
+          <p class="eyebrow">ИНТЕЛЛЕКТУАЛЬНЫЙ ПОМОЩНИК</p>
+          <h1>Здравствуйте, Мерген!</h1>
+          <p class="sub">Я помогу найти информацию о колледже, учёбе и студенческой жизни.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-question="Как узнать расписание занятий?"><b>▦ Расписание занятий</b><small>Где посмотреть расписание?</small></button>
+            <button class="suggestion" data-question="Какие документы нужны для получения справки?"><b>▤ Документы</b><small>Справки и заявления</small></button>
+            <button class="suggestion" data-question="Какие специальности есть в колледже?"><b>⌘ Специальности</b><small>Информация об обучении</small></button>
+            <button class="suggestion" data-question="Как связаться с администрацией колледжа?"><b>♧ Контакты</b><small>К кому обратиться?</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <form class="composer" id="chatForm">
+          <input id="question" autocomplete="off" placeholder="Напишите свой вопрос..." aria-label="Ваш вопрос">
+          <button type="submit" aria-label="Отправить">➤</button>
+          <div class="hint">Демо-версия: ответы формируются из встроенной базы знаний колледжа.</div>
+        </form>
+      </section>
+
+      <section class="view hidden" id="knowledgeView">
+        <div class="page-heading"><p class="eyebrow">ИНФОРМАЦИЯ</p><h1>База знаний</h1><p class="sub">Примеры разделов, которые можно заполнить данными вашего колледжа.</p></div>
+        <div class="knowledge-grid" id="knowledgeGrid"></div>
+      </section>
+
+      <section class="view hidden" id="aboutView">
+        <div class="page-heading"><p class="eyebrow">ПРАКТИЧЕСКИЙ ПРОЕКТ</p><h1>О проекте</h1><p class="sub">Интеллектуальный чат-бот колледжа</p></div>
+        <div class="about-card">
+          <h2>College AI Assistant</h2>
+          <p>Веб-приложение для ответов на вопросы студентов. В демонстрационной версии используется локальная база часто задаваемых вопросов.</p>
+          <h3>Автор проекта</h3><p>Кунанбаев Мерген Канагатович</p>
+          <h3>Планируемые технологии</h3>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>AI API</span></div>
+          <p class="notice">Важно: это демонстрационный прототип. Для реальных ответов об учебном заведении нужно добавить проверенную информацию колледжа и подключить сервер с AI API.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
